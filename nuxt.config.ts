@@ -1,3 +1,4 @@
+import tailwindcss from '@tailwindcss/vite'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
@@ -6,9 +7,11 @@ export default defineNuxtConfig({
     enabled: true
   },
 
-  modules: ['@nuxtjs/tailwindcss'],
+  css: ['~/assets/main.css'],
 
-  css: ['~/assets/css/main.css'],
+  vite: {
+    plugins: [tailwindcss()]
+  },
 
   app: {
     head: {
