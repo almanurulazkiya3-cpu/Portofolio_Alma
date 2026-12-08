@@ -3,6 +3,10 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
 
+  dir: {
+    pages: '../pages'
+  },
+
   devtools: {
     enabled: true
   },
